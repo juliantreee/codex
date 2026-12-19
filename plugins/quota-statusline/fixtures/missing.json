@@ -1,0 +1,8 @@
+{
+  "account": {
+    "rate_limits": []
+  },
+  "thread": {
+    "id": "fixture-thread"
+  }
+}
