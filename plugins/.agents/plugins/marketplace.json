@@ -1,0 +1,13 @@
+{
+  "name": "quota-statusline-local",
+  "plugins": [
+    {
+      "name": "quota-statusline",
+      "source": {
+        "source": "local",
+        "path": "./quota-statusline"
+      }
+    }
+  ]
+}
+
