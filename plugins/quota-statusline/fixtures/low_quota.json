@@ -1,0 +1,27 @@
+{
+  "account": {
+    "rate_limits": [
+      {
+        "limit_id": "codex",
+        "limit_name": null,
+        "primary_limit": {
+          "used_percent": 96.5,
+          "window_minutes": 300,
+          "resets_at": 1797652700
+        },
+        "secondary_limit": {
+          "used_percent": 83.0,
+          "window_minutes": 10080,
+          "resets_at": 1797743600
+        }
+      }
+    ]
+  },
+  "app": {
+    "cli_version": "0.0.0",
+    "ui_extensions_version": 1
+  },
+  "thread": {
+    "id": "fixture-thread"
+  }
+}

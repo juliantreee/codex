@@ -1,0 +1,10 @@
+{
+  "name": "quota-statusline",
+  "version": "0.1.0",
+  "description": "Status line provider that shows the remaining 5-hour and weekly Codex quota as progress bars."
+}
+
+
+
+
+
