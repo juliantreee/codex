@@ -1,0 +1,8 @@
+# Add this to ~/.codex/config.toml after installing the plugin.
+# The quota bars then appear on the normal Codex screen at startup.
+[tui]
+status_line_provider = { server = "quota_statusline", tool = "quota" }
+
+
+
+
